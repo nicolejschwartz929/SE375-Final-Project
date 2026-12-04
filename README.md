@@ -168,5 +168,3 @@ The results of the three trials are displayed below:
 | 3                | 50                    |
 
 These results give a mean distance of 51.333 inches. Based on the results, the chosen settings were relatively successful in hitting the target distance. Each one fell slightly short. A possible way to adjust the settings to add approximately 3.67 more inches would be to release the Statpult at a slightly greater stop angle.
-
-**###Conclusion and Recommendation**

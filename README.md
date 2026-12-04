@@ -57,7 +57,7 @@ The main effect in this experiment would show how a change in one specific facto
 
 To calculate main effect, we first calculated the mean projectile distance for each factor at both its “high” and “low” level. These means were calculated using observations that had varying combinations of levels for the other factors. The RStudio output for this can be found below:
 
-![](media/image2.png)
+![](image2.png)
 
 The main effect of each factor can be calculated with the equation below:
 
@@ -75,7 +75,7 @@ The calculations for the main effect can be found in the table below.
 
 The following charts were created in RStudio to visually represent how projectile distance changes as the individual factors are changed.
 
-![](media/image3.png)
+![](image3.png)
 
 Based on the calculated main effects of the individual factors, the following conclusions can be made:
 
@@ -93,7 +93,7 @@ Next, the interactions between the factors were analyzed. Interaction describes 
 
 Using RStudio, the interaction effects were calculated. The RStudio output can be found in the image below, and the results are consolidated into the table below the output:
 
-![](media/image4.png)
+![](image4.png)
 
 | Interaction | Factors Involved                          | Calculated Interaction Effect |
 |-------------|-------------------------------------------|-------------------------------|
@@ -104,13 +104,13 @@ Using RStudio, the interaction effects were calculated. The RStudio output can b
 
 Interaction plots can be found below. If the lines are parallel, it suggests no interaction. However, the greater the difference in slopes, the stronger the interaction between the two factors.
 
-![](media/image5.png)
+![](image5.png)
 
-![](media/image6.png)
+![](image6.png)
 
 The analysis of the interaction effect suggests that there is relatively little interaction. The largest interaction effect was displayed between hook position and arm angle, with a value of 2.86667. The smallest interaction effect was the interaction effect between projectile type and arm angle, with an effect of 0.008- almost a negligible amount.
 
-![](media/image7.png)
+![](image7.png)
 
 ### ANOVA
 
@@ -118,13 +118,13 @@ To investigate the statistical significance of the main effects and interaction 
 
 Conducting ANOVA in R produced the following output:
 
-![](media/image8.png)
+![](image8.png)
 
 To determine statistical significance, we must compare the F-value of the determined main effects and determined interaction effects to an appropriate critical value obtained from a table within the SE375 Reference Handbook.
 
 The rejection criteria below states that if the the determined F-value of an effect is greater than the critical F-value, then we reject the null hypothesis that there is no effect of that factor on the projectile distance, or that there is no significant interaction effect present.
 
-![](media/image9.png)
+![](image9.png)
 
 Assuming an alpha of 0.05, we get a critical value of 4.260. Therefore, if an effect’s F-Value is greater than 4.260, then we can reject the null that the effect is not statistically significant.
 

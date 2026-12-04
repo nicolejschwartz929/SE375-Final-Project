@@ -10,7 +10,9 @@ The purpose of this experiment was to determine which main factors influence the
 
 We chose to conduct a full factorial experiment. We varied three different factors, assigning both “high” and “low” levels. Our three factors with two levels each gave us 8 combinations, and we repeated each combination four times, recording total of 32 observations. Additionally, the order of these observations was randomized before the experiment was performed.
 
-Table 1 below displays the factors varied in the experiment, as well as their designated “high” and “low” levels. Additionally, the factors held constant are shown in Table 2 below with their constant values.
+We chose a full factorial experiment over a fractional factorial experiment because although having replicates reduces error, more information would have been lost by not testing every possible combination. Since the physical structure of the Statapult does not vary significantly, we could reduce error by ensuring the settings are correct for each observation, while still benefitting from testing every possible combination.
+
+Table 1 displays the factors varied in the experiment, as well as their designated “high” and “low” levels. Additionally, the factors held constant are shown in Table 2 with their constant values.
 
 | **Factor:**     | **“Low” Level** | **“High” Level** |
 |-----------------|-----------------|------------------|
@@ -104,19 +106,22 @@ Using RStudio, the interaction effects were calculated. The RStudio output can b
 
 Interaction plots can be found below. If the lines are parallel, it suggests no interaction. However, the greater the difference in slopes, the stronger the interaction between the two factors.
 
-![](image5.png)
-
 ![](image6.png)
+Interaction Plot 1 (AB): Hook Position and Projectile Type
 
-The analysis of the interaction effect suggests that there is relatively little interaction. The largest interaction effect was displayed between hook position and arm angle, with a value of 2.86667. The smallest interaction effect was the interaction effect between projectile type and arm angle, with an effect of 0.008- almost a negligible amount.
+![](image5.png)
+Interaction Plot 2 (AC): Projectile Type and Arm Angle
 
 ![](image7.png)
+Interaction Plot 3 (BC): Hook Position and Arm Angle
+
+The analysis of the interaction effect suggests that there is relatively little interaction. The largest interaction effect was displayed between hook position and arm angle, with a value of 2.86667. The smallest interaction effect was the interaction effect between projectile type and arm angle, with an effect of 0.008- almost a negligible amount.
 
 ### ANOVA
 
 To investigate the statistical significance of the main effects and interaction effects, ANOVA was conducted. The goal of this was to distinguish statistically significant effects from variability due to human or experimental error.
 
-Conducting ANOVA in R produced the following output:
+Conducting ANOVA in RStudio produced the following output:
 
 ![](image8.png)
 
@@ -164,3 +169,4 @@ The results of the three trials are displayed below:
 
 These results give a mean distance of 51.333 inches. Based on the results, the chosen settings were relatively successful in hitting the target distance. Each one fell slightly short. A possible way to adjust the settings to add approximately 3.67 more inches would be to release the Statpult at a slightly greater stop angle.
 
+**###Conclusion and Recommendation**

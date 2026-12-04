@@ -47,7 +47,7 @@ The overall summary statistics for the data collected can be found below. The st
 
 The boxplot below provides a visual summary of all 32 datapoints.
 
-<img src="./media/image1.png" alt="Boxplot" width="500">
+![](media/image1.png)
 
 Further analysis was performed using RStudio to determine which factors had the greatest effect in launching the projectile to its goal distance of 55 inches. Additionally, analysis was conducted on the interaction effects between the factors.
 
